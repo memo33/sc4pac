@@ -1,6 +1,6 @@
 group: "null-45"
 name: "more-demand-info-dll"
-version: "1.3.1-1"
+version: "1.3.2"
 subfolder: "150-mods"
 dependencies:
 - "config:sc4-edition-windows-digital"
@@ -8,7 +8,7 @@ assets:
 - assetId: "null-45-more-demand-info"
   withChecksum:
   - include: "/SC4MoreDemandInfo.dll"
-    sha256: 8A50C96E3473215A141D9773973966933FD91B29C5102301F116644FDF32D4A2
+    sha256: 1b678c7202961af106e166b6622a6c3c93c634013c80655c6309fb1e83288714
 
 info:
   summary: "A DLL plugin that provides modders with more RCI demand info"
@@ -23,7 +23,7 @@ info:
 
 ---
 assetId: "null-45-more-demand-info"
-version: "1.3.1-1"
-lastModified: "2026-05-29T15:43:39Z"
+version: "1.3.2"
+lastModified: "2026-12-02T10:40:03Z"
 nonPersistentUrl: "https://community.simtropolis.com/files/file/35978-sc4-more-demand-info/?do=download"
-url: "https://github.com/0xC0000054/sc4-more-demand-info/releases/download/v1.3.1/SC4MoreDemandInfo.zip"
+url: "https://github.com/0xC0000054/sc4-more-demand-info/releases/download/v1.3.2/SC4MoreDemandInfo.zip"
