@@ -1,0 +1,176 @@
+assetId: vester-train-mods-vol04-glr-tram
+version: "4"
+lastModified: "2026-12-06T05:51:38-08:00"
+url: https://www.sc4evermore.com/index.php/downloads/send/41-automata-mods/302-bsc-vdk-train-mods-vol-04-glr-tram-mod-vol04
+
+---
+group: vester
+name: glr-tram-mod-vol04
+version: "4"
+subfolder: 780-automata
+
+info:
+  summary: VDK GLR/Tram Mod Vol04
+  description: |
+    This package includes mods for 22 different light rail trains. They are inspired by trains around the world.
+
+    The trains in this package have been configured for use with `pkg=memo:better-trains-dll`.
+    You can select up to 4 different styles.
+  author: vester/VDK
+  website: https://www.sc4evermore.com/index.php/downloads/download/302-bsc-vdk-train-mods-vol-04-glr-tram-mod-vol04
+  images:
+  - https://www.sc4evermore.com/images/jdownloads/screenshots/VDKGLRTrainModsVol4.jpg
+
+dependencies:
+- memo:better-trains-dll
+
+assets:
+- assetId: vester-train-mods-vol04-glr-tram
+  withConditions:
+  - ifVariant:
+      vester:glr-tram-mod-vol04:style1: "none"
+      vester:glr-tram-mod-vol04:style2: "none"
+      vester:glr-tram-mod-vol04:style3: "none"
+      vester:glr-tram-mod-vol04:style4: "none"
+    exclude: [ "." ]  # everything
+
+  - { ifVariant: { vester:glr-tram-mod-vol04:style1: "DART" }, include: [ "/VDK GLR Vol04 DART" ] }
+  - { ifVariant: { vester:glr-tram-mod-vol04:style1: "DCom" }, include: [ "/VDK GLR Vol04 DCom" ] }
+  - { ifVariant: { vester:glr-tram-mod-vol04:style1: "IEIC" }, include: [ "/VDK GLR Vol04 IEIC" ] }
+  - { ifVariant: { vester:glr-tram-mod-vol04:style1: "TPF1" }, include: [ "/VDK GLR Vol04 TPF1" ] }
+  - { ifVariant: { vester:glr-tram-mod-vol04:style1: "TPF2" }, include: [ "/VDK GLR Vol04 TPF2" ] }
+  - { ifVariant: { vester:glr-tram-mod-vol04:style1: "STB"  }, include: [ "/VDK GLR Vol04 STB"  ] }
+  - { ifVariant: { vester:glr-tram-mod-vol04:style1: "HTM"  }, include: [ "/VDK GLR Vol04 HTM"  ] }
+  - { ifVariant: { vester:glr-tram-mod-vol04:style1: "MWP"  }, include: [ "/VDK GLR Vol04 MWP"  ] }
+  - { ifVariant: { vester:glr-tram-mod-vol04:style1: "PMPK" }, include: [ "/VDK GLR Vol04 PMPK" ] }
+  - { ifVariant: { vester:glr-tram-mod-vol04:style1: "KMPK" }, include: [ "/VDK GLR Vol04 KMPK" ] }
+  - { ifVariant: { vester:glr-tram-mod-vol04:style1: "RSR1" }, include: [ "/VDK GLR Vol04 RSR1" ] }
+  - { ifVariant: { vester:glr-tram-mod-vol04:style1: "RSR2" }, include: [ "/VDK GLR Vol04 RSR2" ] }
+  - { ifVariant: { vester:glr-tram-mod-vol04:style1: "DLR1" }, include: [ "/VDK GLR Vol04 DLR1" ] }
+  - { ifVariant: { vester:glr-tram-mod-vol04:style1: "DLR2" }, include: [ "/VDK GLR Vol04 DLR2" ] }
+  - { ifVariant: { vester:glr-tram-mod-vol04:style1: "LUG1" }, include: [ "/VDK GLR Vol04 LUG1" ] }
+  - { ifVariant: { vester:glr-tram-mod-vol04:style1: "LUG2" }, include: [ "/VDK GLR Vol04 LUG2" ] }
+  - { ifVariant: { vester:glr-tram-mod-vol04:style1: "LOG"  }, include: [ "/VDK GLR Vol04 LOG"  ] }
+  - { ifVariant: { vester:glr-tram-mod-vol04:style1: "TLL"  }, include: [ "/VDK GLR Vol04 TLL"  ] }
+  - { ifVariant: { vester:glr-tram-mod-vol04:style1: "LVB1" }, include: [ "/VDK GLR Vol04 LVB1" ] }
+  - { ifVariant: { vester:glr-tram-mod-vol04:style1: "LVB2" }, include: [ "/VDK GLR Vol04 LVB2" ] }
+  - { ifVariant: { vester:glr-tram-mod-vol04:style1: "LVB3" }, include: [ "/VDK GLR Vol04 LVB3" ] }
+  - { ifVariant: { vester:glr-tram-mod-vol04:style1: "LVB4" }, include: [ "/VDK GLR Vol04 LVB4" ] }
+
+  - { ifVariant: { vester:glr-tram-mod-vol04:style2: "DART" }, include: [ "/VDK GLR Vol04 DART" ] }
+  - { ifVariant: { vester:glr-tram-mod-vol04:style2: "DCom" }, include: [ "/VDK GLR Vol04 DCom" ] }
+  - { ifVariant: { vester:glr-tram-mod-vol04:style2: "IEIC" }, include: [ "/VDK GLR Vol04 IEIC" ] }
+  - { ifVariant: { vester:glr-tram-mod-vol04:style2: "TPF1" }, include: [ "/VDK GLR Vol04 TPF1" ] }
+  - { ifVariant: { vester:glr-tram-mod-vol04:style2: "TPF2" }, include: [ "/VDK GLR Vol04 TPF2" ] }
+  - { ifVariant: { vester:glr-tram-mod-vol04:style2: "STB"  }, include: [ "/VDK GLR Vol04 STB"  ] }
+  - { ifVariant: { vester:glr-tram-mod-vol04:style2: "HTM"  }, include: [ "/VDK GLR Vol04 HTM"  ] }
+  - { ifVariant: { vester:glr-tram-mod-vol04:style2: "MWP"  }, include: [ "/VDK GLR Vol04 MWP"  ] }
+  - { ifVariant: { vester:glr-tram-mod-vol04:style2: "PMPK" }, include: [ "/VDK GLR Vol04 PMPK" ] }
+  - { ifVariant: { vester:glr-tram-mod-vol04:style2: "KMPK" }, include: [ "/VDK GLR Vol04 KMPK" ] }
+  - { ifVariant: { vester:glr-tram-mod-vol04:style2: "RSR1" }, include: [ "/VDK GLR Vol04 RSR1" ] }
+  - { ifVariant: { vester:glr-tram-mod-vol04:style2: "RSR2" }, include: [ "/VDK GLR Vol04 RSR2" ] }
+  - { ifVariant: { vester:glr-tram-mod-vol04:style2: "DLR1" }, include: [ "/VDK GLR Vol04 DLR1" ] }
+  - { ifVariant: { vester:glr-tram-mod-vol04:style2: "DLR2" }, include: [ "/VDK GLR Vol04 DLR2" ] }
+  - { ifVariant: { vester:glr-tram-mod-vol04:style2: "LUG1" }, include: [ "/VDK GLR Vol04 LUG1" ] }
+  - { ifVariant: { vester:glr-tram-mod-vol04:style2: "LUG2" }, include: [ "/VDK GLR Vol04 LUG2" ] }
+  - { ifVariant: { vester:glr-tram-mod-vol04:style2: "LOG"  }, include: [ "/VDK GLR Vol04 LOG"  ] }
+  - { ifVariant: { vester:glr-tram-mod-vol04:style2: "TLL"  }, include: [ "/VDK GLR Vol04 TLL"  ] }
+  - { ifVariant: { vester:glr-tram-mod-vol04:style2: "LVB1" }, include: [ "/VDK GLR Vol04 LVB1" ] }
+  - { ifVariant: { vester:glr-tram-mod-vol04:style2: "LVB2" }, include: [ "/VDK GLR Vol04 LVB2" ] }
+  - { ifVariant: { vester:glr-tram-mod-vol04:style2: "LVB3" }, include: [ "/VDK GLR Vol04 LVB3" ] }
+  - { ifVariant: { vester:glr-tram-mod-vol04:style2: "LVB4" }, include: [ "/VDK GLR Vol04 LVB4" ] }
+
+  - { ifVariant: { vester:glr-tram-mod-vol04:style3: "DART" }, include: [ "/VDK GLR Vol04 DART" ] }
+  - { ifVariant: { vester:glr-tram-mod-vol04:style3: "DCom" }, include: [ "/VDK GLR Vol04 DCom" ] }
+  - { ifVariant: { vester:glr-tram-mod-vol04:style3: "IEIC" }, include: [ "/VDK GLR Vol04 IEIC" ] }
+  - { ifVariant: { vester:glr-tram-mod-vol04:style3: "TPF1" }, include: [ "/VDK GLR Vol04 TPF1" ] }
+  - { ifVariant: { vester:glr-tram-mod-vol04:style3: "TPF2" }, include: [ "/VDK GLR Vol04 TPF2" ] }
+  - { ifVariant: { vester:glr-tram-mod-vol04:style3: "STB"  }, include: [ "/VDK GLR Vol04 STB"  ] }
+  - { ifVariant: { vester:glr-tram-mod-vol04:style3: "HTM"  }, include: [ "/VDK GLR Vol04 HTM"  ] }
+  - { ifVariant: { vester:glr-tram-mod-vol04:style3: "MWP"  }, include: [ "/VDK GLR Vol04 MWP"  ] }
+  - { ifVariant: { vester:glr-tram-mod-vol04:style3: "PMPK" }, include: [ "/VDK GLR Vol04 PMPK" ] }
+  - { ifVariant: { vester:glr-tram-mod-vol04:style3: "KMPK" }, include: [ "/VDK GLR Vol04 KMPK" ] }
+  - { ifVariant: { vester:glr-tram-mod-vol04:style3: "RSR1" }, include: [ "/VDK GLR Vol04 RSR1" ] }
+  - { ifVariant: { vester:glr-tram-mod-vol04:style3: "RSR2" }, include: [ "/VDK GLR Vol04 RSR2" ] }
+  - { ifVariant: { vester:glr-tram-mod-vol04:style3: "DLR1" }, include: [ "/VDK GLR Vol04 DLR1" ] }
+  - { ifVariant: { vester:glr-tram-mod-vol04:style3: "DLR2" }, include: [ "/VDK GLR Vol04 DLR2" ] }
+  - { ifVariant: { vester:glr-tram-mod-vol04:style3: "LUG1" }, include: [ "/VDK GLR Vol04 LUG1" ] }
+  - { ifVariant: { vester:glr-tram-mod-vol04:style3: "LUG2" }, include: [ "/VDK GLR Vol04 LUG2" ] }
+  - { ifVariant: { vester:glr-tram-mod-vol04:style3: "LOG"  }, include: [ "/VDK GLR Vol04 LOG"  ] }
+  - { ifVariant: { vester:glr-tram-mod-vol04:style3: "TLL"  }, include: [ "/VDK GLR Vol04 TLL"  ] }
+  - { ifVariant: { vester:glr-tram-mod-vol04:style3: "LVB1" }, include: [ "/VDK GLR Vol04 LVB1" ] }
+  - { ifVariant: { vester:glr-tram-mod-vol04:style3: "LVB2" }, include: [ "/VDK GLR Vol04 LVB2" ] }
+  - { ifVariant: { vester:glr-tram-mod-vol04:style3: "LVB3" }, include: [ "/VDK GLR Vol04 LVB3" ] }
+  - { ifVariant: { vester:glr-tram-mod-vol04:style3: "LVB4" }, include: [ "/VDK GLR Vol04 LVB4" ] }
+
+  - { ifVariant: { vester:glr-tram-mod-vol04:style4: "DART" }, include: [ "/VDK GLR Vol04 DART" ] }
+  - { ifVariant: { vester:glr-tram-mod-vol04:style4: "DCom" }, include: [ "/VDK GLR Vol04 DCom" ] }
+  - { ifVariant: { vester:glr-tram-mod-vol04:style4: "IEIC" }, include: [ "/VDK GLR Vol04 IEIC" ] }
+  - { ifVariant: { vester:glr-tram-mod-vol04:style4: "TPF1" }, include: [ "/VDK GLR Vol04 TPF1" ] }
+  - { ifVariant: { vester:glr-tram-mod-vol04:style4: "TPF2" }, include: [ "/VDK GLR Vol04 TPF2" ] }
+  - { ifVariant: { vester:glr-tram-mod-vol04:style4: "STB"  }, include: [ "/VDK GLR Vol04 STB"  ] }
+  - { ifVariant: { vester:glr-tram-mod-vol04:style4: "HTM"  }, include: [ "/VDK GLR Vol04 HTM"  ] }
+  - { ifVariant: { vester:glr-tram-mod-vol04:style4: "MWP"  }, include: [ "/VDK GLR Vol04 MWP"  ] }
+  - { ifVariant: { vester:glr-tram-mod-vol04:style4: "PMPK" }, include: [ "/VDK GLR Vol04 PMPK" ] }
+  - { ifVariant: { vester:glr-tram-mod-vol04:style4: "KMPK" }, include: [ "/VDK GLR Vol04 KMPK" ] }
+  - { ifVariant: { vester:glr-tram-mod-vol04:style4: "RSR1" }, include: [ "/VDK GLR Vol04 RSR1" ] }
+  - { ifVariant: { vester:glr-tram-mod-vol04:style4: "RSR2" }, include: [ "/VDK GLR Vol04 RSR2" ] }
+  - { ifVariant: { vester:glr-tram-mod-vol04:style4: "DLR1" }, include: [ "/VDK GLR Vol04 DLR1" ] }
+  - { ifVariant: { vester:glr-tram-mod-vol04:style4: "DLR2" }, include: [ "/VDK GLR Vol04 DLR2" ] }
+  - { ifVariant: { vester:glr-tram-mod-vol04:style4: "LUG1" }, include: [ "/VDK GLR Vol04 LUG1" ] }
+  - { ifVariant: { vester:glr-tram-mod-vol04:style4: "LUG2" }, include: [ "/VDK GLR Vol04 LUG2" ] }
+  - { ifVariant: { vester:glr-tram-mod-vol04:style4: "LOG"  }, include: [ "/VDK GLR Vol04 LOG"  ] }
+  - { ifVariant: { vester:glr-tram-mod-vol04:style4: "TLL"  }, include: [ "/VDK GLR Vol04 TLL"  ] }
+  - { ifVariant: { vester:glr-tram-mod-vol04:style4: "LVB1" }, include: [ "/VDK GLR Vol04 LVB1" ] }
+  - { ifVariant: { vester:glr-tram-mod-vol04:style4: "LVB2" }, include: [ "/VDK GLR Vol04 LVB2" ] }
+  - { ifVariant: { vester:glr-tram-mod-vol04:style4: "LVB3" }, include: [ "/VDK GLR Vol04 LVB3" ] }
+  - { ifVariant: { vester:glr-tram-mod-vol04:style4: "LVB4" }, include: [ "/VDK GLR Vol04 LVB4" ] }
+
+variantInfo:
+- variantId: vester:glr-tram-mod-vol04:style1
+  description: |-
+    Choose a GLR/Tram style (1 of 4).
+
+    ![](https://www.sc4evermore.com/images/jdownloads/screenshots/VDKGLRTrainModsVol4.jpg)
+  values: &values
+  - { value: "none", description: "No train will be installed for this slot." }
+  - { value: "DART", description: "Dublin Area Rapid Transit" }
+  - { value: "DCom", description: "Dublic Commuter Trains" }
+  - { value: "IEIC", description: "Irish Rail" }
+  - { value: "TPF1", description: "Tramway, Paris" }
+  - { value: "TPF2", description: "Tramway, Paris" }
+  - { value: "STB" , description: "Stockholm T-Bana" }
+  - { value: "HTM" , description: "Hauge, HTM, Netherlands" }
+  - { value: "MWP" , description: "Warsaw Metro" }
+  - { value: "PMPK", description: "Poznan, MPK, Poland" }
+  - { value: "KMPK", description: "Kraków, MPK, Poland" }
+  - { value: "RSR1", description: "Randstad Rail, Netherlands" }
+  - { value: "RSR2", description: "Randstad Rail, Netherlands" }
+  - { value: "DLR1", description: "Dockland Light Rail, London" }
+  - { value: "DLR2", description: "Dockland Light Rail, London" }
+  - { value: "LUG1", description: "London Underground" }
+  - { value: "LUG2", description: "London Underground" }
+  - { value: "LOG" , description: "London Overground" }
+  - { value: "TLL" , description: "Thameslink, London" }
+  - { value: "LVB1", description: "Leipzig, LBV, Germany" }
+  - { value: "LVB2", description: "Leipzig, LBV, Germany" }
+  - { value: "LVB3", description: "Leipzig, LBV, Germany" }
+  - { value: "LVB4", description: "Leipzig, LBV, Germany" }
+- variantId: vester:glr-tram-mod-vol04:style2
+  description: |-
+    Choose a GLR/Tram style (2 of 4).
+
+    ![](https://www.sc4evermore.com/images/jdownloads/screenshots/VDKGLRTrainModsVol4.jpg)
+  values: *values
+- variantId: vester:glr-tram-mod-vol04:style3
+  description: |-
+    Choose a GLR/Tram style (3 of 4).
+
+    ![](https://www.sc4evermore.com/images/jdownloads/screenshots/VDKGLRTrainModsVol4.jpg)
+  values: *values
+- variantId: vester:glr-tram-mod-vol04:style4
+  description: |-
+    Choose a GLR/Tram style (4 of 4).
+
+    ![](https://www.sc4evermore.com/images/jdownloads/screenshots/VDKGLRTrainModsVol4.jpg)
+  values: *values

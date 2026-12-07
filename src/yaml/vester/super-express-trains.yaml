@@ -1,0 +1,248 @@
+assetId: vester-train-mods-vol06-super-express
+version: "3"
+lastModified: "2026-12-07T12:06:14-08:00"
+url: https://www.sc4evermore.com/index.php/downloads/send/41-automata-mods/307-bsc-vdk-train-mods-vol-06-super-express-trains
+
+---
+group: vester
+name: super-express-trains-vol06
+version: "3"
+subfolder: 780-automata
+
+info:
+  summary: VDK Super Express Trains Vol06
+  description: |
+    This package includes passenger rail mods for 36 trains from Japan and South Africa.
+    Most of these were inpired by real trains, some are color variations.
+
+    The trains in this package have been configured for use with `pkg=memo:better-trains-dll`.
+    You can select up to 4 different styles.
+  author: vester/VDK
+  website: https://www.sc4evermore.com/index.php/downloads/download/307-bsc-vdk-train-mods-vol-06-super-express-trains
+  images:
+  - https://www.sc4evermore.com/images/jdownloads/screenshots/super-express-trains-montage.jpeg
+
+dependencies:
+- memo:better-trains-dll
+
+assets:
+- assetId: vester-train-mods-vol06-super-express
+  withConditions:
+  - ifVariant:
+      vester:super-express-trains-vol06:style1: "none"
+      vester:super-express-trains-vol06:style2: "none"
+      vester:super-express-trains-vol06:style3: "none"
+      vester:super-express-trains-vol06:style4: "none"
+    exclude: [ "." ]  # everything
+
+  - { ifVariant: { vester:super-express-trains-vol06:style1: "SkyA"      }, include: [ "/VDK Train Vol06 AE Asama Skyliner"           ] }
+  - { ifVariant: { vester:super-express-trains-vol06:style1: "SkyB"      }, include: [ "/VDK Train Vol06 AE Ke.sei Skyliner"          ] }
+  - { ifVariant: { vester:super-express-trains-vol06:style1: "SkyG"      }, include: [ "/VDK Train Vol06 AE Skyliner Green"           ] }
+  - { ifVariant: { vester:super-express-trains-vol06:style1: "SkyP"      }, include: [ "/VDK Train Vol06 AE Skyliner Purple"          ] }
+  - { ifVariant: { vester:super-express-trains-vol06:style1: "SkyR"      }, include: [ "/VDK Train Vol06 AE Skyliner Red"             ] }
+  - { ifVariant: { vester:super-express-trains-vol06:style1: "SkyT"      }, include: [ "/VDK Train Vol06 AE Tsubasa Skyliner"         ] }
+  - { ifVariant: { vester:super-express-trains-vol06:style1: "AceG"      }, include: [ "/VDK Train Vol06 22600 Green ACE"             ] }
+  - { ifVariant: { vester:super-express-trains-vol06:style1: "AceK"      }, include: [ "/VDK Train Vol06 22600 Kintetsu ACE"          ] }
+  - { ifVariant: { vester:super-express-trains-vol06:style1: "CR"        }, include: [ "/VDK Train Vol06 Cross Rail"                  ] }
+  - { ifVariant: { vester:super-express-trains-vol06:style1: "GT"        }, include: [ "/VDK Train Vol06 GauTrain"                    ] }
+  - { ifVariant: { vester:super-express-trains-vol06:style1: "HERG"      }, include: [ "/VDK Train Vol06 HER type G"                  ] }
+  - { ifVariant: { vester:super-express-trains-vol06:style1: "LEXG"      }, include: [ "/VDK Train Vol06 LEX type G"                  ] }
+  - { ifVariant: { vester:super-express-trains-vol06:style1: "LEXN"      }, include: [ "/VDK Train Vol06 E259 LEX"                    ] }
+  - { ifVariant: { vester:super-express-trains-vol06:style1: "HEX"       }, include: [ "/VDK Train Vol06 E259 HEX"                    ] }
+  - { ifVariant: { vester:super-express-trains-vol06:style1: "NEX"       }, include: [ "/VDK Train Vol06 E259 NEX"                    ] }
+  - { ifVariant: { vester:super-express-trains-vol06:style1: "Gekko"     }, include: [ "/VDK Train Vol06 JNR985 Gekko"                ] }
+  - { ifVariant: { vester:super-express-trains-vol06:style1: "Raicho"    }, include: [ "/VDK Train Vol06 JNR985 Raicho"               ] }
+  - { ifVariant: { vester:super-express-trains-vol06:style1: "Aizu"      }, include: [ "/VDK Train Vol06 JRE985 Aizu"                 ] }
+  - { ifVariant: { vester:super-express-trains-vol06:style1: "Asama"     }, include: [ "/VDK Train Vol06 JRE985 Asama"                ] }
+  - { ifVariant: { vester:super-express-trains-vol06:style1: "Ayano"     }, include: [ "/VDK Train Vol06 JRE985 Ayano"                ] }
+  - { ifVariant: { vester:super-express-trains-vol06:style1: "Azusa"     }, include: [ "/VDK Train Vol06 JRE985 Azusa"                ] }
+  - { ifVariant: { vester:super-express-trains-vol06:style1: "Kamoshika" }, include: [ "/VDK Train Vol06 JRE985 Kamoshika"            ] }
+  - { ifVariant: { vester:super-express-trains-vol06:style1: "Viva"      }, include: [ "/VDK Train Vol06 JRE985 Viva Aizu"            ] }
+  - { ifVariant: { vester:super-express-trains-vol06:style1: "Kuroshio"  }, include: [ "/VDK Train Vol06 JRW985 Kuroshio"             ] }
+  - { ifVariant: { vester:super-express-trains-vol06:style1: "Shirasagi" }, include: [ "/VDK Train Vol06 JRW985 Shirasagi"            ] }
+  - { ifVariant: { vester:super-express-trains-vol06:style1: "SKuroshio" }, include: [ "/VDK Train Vol06 JRW985 Super Kuroshio"       ] }
+  - { ifVariant: { vester:super-express-trains-vol06:style1: "Tamba"     }, include: [ "/VDK Train Vol06 JRW985 Tamba"                ] }
+  - { ifVariant: { vester:super-express-trains-vol06:style1: "Yakumo"    }, include: [ "/VDK Train Vol06 JRW985 Yakumo"               ] }
+  - { ifVariant: { vester:super-express-trains-vol06:style1: "Yuttari"   }, include: [ "/VDK Train Vol06 JRW985 Yuttari Yakumo"       ] }
+  - { ifVariant: { vester:super-express-trains-vol06:style1: "Hakucho"   }, include: [ "/VDK Train Vol06 HEAT 789-1000 Super Hakucho" ] }
+  - { ifVariant: { vester:super-express-trains-vol06:style1: "Furico"    }, include: [ "/VDK Train Vol06 Furico 281 Super Hokuto"     ] }
+  - { ifVariant: { vester:super-express-trains-vol06:style1: "Hokuto"    }, include: [ "/VDK Train Vol06 HEAT281 Super Hokuto"        ] }
+  - { ifVariant: { vester:super-express-trains-vol06:style1: "Kamui"     }, include: [ "/VDK Train Vol06 789 Super Kamui"             ] }
+  - { ifVariant: { vester:super-express-trains-vol06:style1: "Ozara"     }, include: [ "/VDK Train Vol06 Furico 283 Super Ozara"      ] }
+  - { ifVariant: { vester:super-express-trains-vol06:style1: "Soya"      }, include: [ "/VDK Train Vol06 Tilt 261 Super Soya"         ] }
+  - { ifVariant: { vester:super-express-trains-vol06:style1: "Tokachi"   }, include: [ "/VDK Train Vol06 Tilt 261 Super Tokachi"      ] }
+
+  - { ifVariant: { vester:super-express-trains-vol06:style2: "SkyA"      }, include: [ "/VDK Train Vol06 AE Asama Skyliner"           ] }
+  - { ifVariant: { vester:super-express-trains-vol06:style2: "SkyB"      }, include: [ "/VDK Train Vol06 AE Ke.sei Skyliner"          ] }
+  - { ifVariant: { vester:super-express-trains-vol06:style2: "SkyG"      }, include: [ "/VDK Train Vol06 AE Skyliner Green"           ] }
+  - { ifVariant: { vester:super-express-trains-vol06:style2: "SkyP"      }, include: [ "/VDK Train Vol06 AE Skyliner Purple"          ] }
+  - { ifVariant: { vester:super-express-trains-vol06:style2: "SkyR"      }, include: [ "/VDK Train Vol06 AE Skyliner Red"             ] }
+  - { ifVariant: { vester:super-express-trains-vol06:style2: "SkyT"      }, include: [ "/VDK Train Vol06 AE Tsubasa Skyliner"         ] }
+  - { ifVariant: { vester:super-express-trains-vol06:style2: "AceG"      }, include: [ "/VDK Train Vol06 22600 Green ACE"             ] }
+  - { ifVariant: { vester:super-express-trains-vol06:style2: "AceK"      }, include: [ "/VDK Train Vol06 22600 Kintetsu ACE"          ] }
+  - { ifVariant: { vester:super-express-trains-vol06:style2: "CR"        }, include: [ "/VDK Train Vol06 Cross Rail"                  ] }
+  - { ifVariant: { vester:super-express-trains-vol06:style2: "GT"        }, include: [ "/VDK Train Vol06 GauTrain"                    ] }
+  - { ifVariant: { vester:super-express-trains-vol06:style2: "HERG"      }, include: [ "/VDK Train Vol06 HER type G"                  ] }
+  - { ifVariant: { vester:super-express-trains-vol06:style2: "LEXG"      }, include: [ "/VDK Train Vol06 LEX type G"                  ] }
+  - { ifVariant: { vester:super-express-trains-vol06:style2: "LEXN"      }, include: [ "/VDK Train Vol06 E259 LEX"                    ] }
+  - { ifVariant: { vester:super-express-trains-vol06:style2: "HEX"       }, include: [ "/VDK Train Vol06 E259 HEX"                    ] }
+  - { ifVariant: { vester:super-express-trains-vol06:style2: "NEX"       }, include: [ "/VDK Train Vol06 E259 NEX"                    ] }
+  - { ifVariant: { vester:super-express-trains-vol06:style2: "Gekko"     }, include: [ "/VDK Train Vol06 JNR985 Gekko"                ] }
+  - { ifVariant: { vester:super-express-trains-vol06:style2: "Raicho"    }, include: [ "/VDK Train Vol06 JNR985 Raicho"               ] }
+  - { ifVariant: { vester:super-express-trains-vol06:style2: "Aizu"      }, include: [ "/VDK Train Vol06 JRE985 Aizu"                 ] }
+  - { ifVariant: { vester:super-express-trains-vol06:style2: "Asama"     }, include: [ "/VDK Train Vol06 JRE985 Asama"                ] }
+  - { ifVariant: { vester:super-express-trains-vol06:style2: "Ayano"     }, include: [ "/VDK Train Vol06 JRE985 Ayano"                ] }
+  - { ifVariant: { vester:super-express-trains-vol06:style2: "Azusa"     }, include: [ "/VDK Train Vol06 JRE985 Azusa"                ] }
+  - { ifVariant: { vester:super-express-trains-vol06:style2: "Kamoshika" }, include: [ "/VDK Train Vol06 JRE985 Kamoshika"            ] }
+  - { ifVariant: { vester:super-express-trains-vol06:style2: "Viva"      }, include: [ "/VDK Train Vol06 JRE985 Viva Aizu"            ] }
+  - { ifVariant: { vester:super-express-trains-vol06:style2: "Kuroshio"  }, include: [ "/VDK Train Vol06 JRW985 Kuroshio"             ] }
+  - { ifVariant: { vester:super-express-trains-vol06:style2: "Shirasagi" }, include: [ "/VDK Train Vol06 JRW985 Shirasagi"            ] }
+  - { ifVariant: { vester:super-express-trains-vol06:style2: "SKuroshio" }, include: [ "/VDK Train Vol06 JRW985 Super Kuroshio"       ] }
+  - { ifVariant: { vester:super-express-trains-vol06:style2: "Tamba"     }, include: [ "/VDK Train Vol06 JRW985 Tamba"                ] }
+  - { ifVariant: { vester:super-express-trains-vol06:style2: "Yakumo"    }, include: [ "/VDK Train Vol06 JRW985 Yakumo"               ] }
+  - { ifVariant: { vester:super-express-trains-vol06:style2: "Yuttari"   }, include: [ "/VDK Train Vol06 JRW985 Yuttari Yakumo"       ] }
+  - { ifVariant: { vester:super-express-trains-vol06:style2: "Hakucho"   }, include: [ "/VDK Train Vol06 HEAT 789-1000 Super Hakucho" ] }
+  - { ifVariant: { vester:super-express-trains-vol06:style2: "Furico"    }, include: [ "/VDK Train Vol06 Furico 281 Super Hokuto"     ] }
+  - { ifVariant: { vester:super-express-trains-vol06:style2: "Hokuto"    }, include: [ "/VDK Train Vol06 HEAT281 Super Hokuto"        ] }
+  - { ifVariant: { vester:super-express-trains-vol06:style2: "Kamui"     }, include: [ "/VDK Train Vol06 789 Super Kamui"             ] }
+  - { ifVariant: { vester:super-express-trains-vol06:style2: "Ozara"     }, include: [ "/VDK Train Vol06 Furico 283 Super Ozara"      ] }
+  - { ifVariant: { vester:super-express-trains-vol06:style2: "Soya"      }, include: [ "/VDK Train Vol06 Tilt 261 Super Soya"         ] }
+  - { ifVariant: { vester:super-express-trains-vol06:style2: "Tokachi"   }, include: [ "/VDK Train Vol06 Tilt 261 Super Tokachi"      ] }
+
+  - { ifVariant: { vester:super-express-trains-vol06:style3: "SkyA"      }, include: [ "/VDK Train Vol06 AE Asama Skyliner"           ] }
+  - { ifVariant: { vester:super-express-trains-vol06:style3: "SkyB"      }, include: [ "/VDK Train Vol06 AE Ke.sei Skyliner"          ] }
+  - { ifVariant: { vester:super-express-trains-vol06:style3: "SkyG"      }, include: [ "/VDK Train Vol06 AE Skyliner Green"           ] }
+  - { ifVariant: { vester:super-express-trains-vol06:style3: "SkyP"      }, include: [ "/VDK Train Vol06 AE Skyliner Purple"          ] }
+  - { ifVariant: { vester:super-express-trains-vol06:style3: "SkyR"      }, include: [ "/VDK Train Vol06 AE Skyliner Red"             ] }
+  - { ifVariant: { vester:super-express-trains-vol06:style3: "SkyT"      }, include: [ "/VDK Train Vol06 AE Tsubasa Skyliner"         ] }
+  - { ifVariant: { vester:super-express-trains-vol06:style3: "AceG"      }, include: [ "/VDK Train Vol06 22600 Green ACE"             ] }
+  - { ifVariant: { vester:super-express-trains-vol06:style3: "AceK"      }, include: [ "/VDK Train Vol06 22600 Kintetsu ACE"          ] }
+  - { ifVariant: { vester:super-express-trains-vol06:style3: "CR"        }, include: [ "/VDK Train Vol06 Cross Rail"                  ] }
+  - { ifVariant: { vester:super-express-trains-vol06:style3: "GT"        }, include: [ "/VDK Train Vol06 GauTrain"                    ] }
+  - { ifVariant: { vester:super-express-trains-vol06:style3: "HERG"      }, include: [ "/VDK Train Vol06 HER type G"                  ] }
+  - { ifVariant: { vester:super-express-trains-vol06:style3: "LEXG"      }, include: [ "/VDK Train Vol06 LEX type G"                  ] }
+  - { ifVariant: { vester:super-express-trains-vol06:style3: "LEXN"      }, include: [ "/VDK Train Vol06 E259 LEX"                    ] }
+  - { ifVariant: { vester:super-express-trains-vol06:style3: "HEX"       }, include: [ "/VDK Train Vol06 E259 HEX"                    ] }
+  - { ifVariant: { vester:super-express-trains-vol06:style3: "NEX"       }, include: [ "/VDK Train Vol06 E259 NEX"                    ] }
+  - { ifVariant: { vester:super-express-trains-vol06:style3: "Gekko"     }, include: [ "/VDK Train Vol06 JNR985 Gekko"                ] }
+  - { ifVariant: { vester:super-express-trains-vol06:style3: "Raicho"    }, include: [ "/VDK Train Vol06 JNR985 Raicho"               ] }
+  - { ifVariant: { vester:super-express-trains-vol06:style3: "Aizu"      }, include: [ "/VDK Train Vol06 JRE985 Aizu"                 ] }
+  - { ifVariant: { vester:super-express-trains-vol06:style3: "Asama"     }, include: [ "/VDK Train Vol06 JRE985 Asama"                ] }
+  - { ifVariant: { vester:super-express-trains-vol06:style3: "Ayano"     }, include: [ "/VDK Train Vol06 JRE985 Ayano"                ] }
+  - { ifVariant: { vester:super-express-trains-vol06:style3: "Azusa"     }, include: [ "/VDK Train Vol06 JRE985 Azusa"                ] }
+  - { ifVariant: { vester:super-express-trains-vol06:style3: "Kamoshika" }, include: [ "/VDK Train Vol06 JRE985 Kamoshika"            ] }
+  - { ifVariant: { vester:super-express-trains-vol06:style3: "Viva"      }, include: [ "/VDK Train Vol06 JRE985 Viva Aizu"            ] }
+  - { ifVariant: { vester:super-express-trains-vol06:style3: "Kuroshio"  }, include: [ "/VDK Train Vol06 JRW985 Kuroshio"             ] }
+  - { ifVariant: { vester:super-express-trains-vol06:style3: "Shirasagi" }, include: [ "/VDK Train Vol06 JRW985 Shirasagi"            ] }
+  - { ifVariant: { vester:super-express-trains-vol06:style3: "SKuroshio" }, include: [ "/VDK Train Vol06 JRW985 Super Kuroshio"       ] }
+  - { ifVariant: { vester:super-express-trains-vol06:style3: "Tamba"     }, include: [ "/VDK Train Vol06 JRW985 Tamba"                ] }
+  - { ifVariant: { vester:super-express-trains-vol06:style3: "Yakumo"    }, include: [ "/VDK Train Vol06 JRW985 Yakumo"               ] }
+  - { ifVariant: { vester:super-express-trains-vol06:style3: "Yuttari"   }, include: [ "/VDK Train Vol06 JRW985 Yuttari Yakumo"       ] }
+  - { ifVariant: { vester:super-express-trains-vol06:style3: "Hakucho"   }, include: [ "/VDK Train Vol06 HEAT 789-1000 Super Hakucho" ] }
+  - { ifVariant: { vester:super-express-trains-vol06:style3: "Furico"    }, include: [ "/VDK Train Vol06 Furico 281 Super Hokuto"     ] }
+  - { ifVariant: { vester:super-express-trains-vol06:style3: "Hokuto"    }, include: [ "/VDK Train Vol06 HEAT281 Super Hokuto"        ] }
+  - { ifVariant: { vester:super-express-trains-vol06:style3: "Kamui"     }, include: [ "/VDK Train Vol06 789 Super Kamui"             ] }
+  - { ifVariant: { vester:super-express-trains-vol06:style3: "Ozara"     }, include: [ "/VDK Train Vol06 Furico 283 Super Ozara"      ] }
+  - { ifVariant: { vester:super-express-trains-vol06:style3: "Soya"      }, include: [ "/VDK Train Vol06 Tilt 261 Super Soya"         ] }
+  - { ifVariant: { vester:super-express-trains-vol06:style3: "Tokachi"   }, include: [ "/VDK Train Vol06 Tilt 261 Super Tokachi"      ] }
+
+  - { ifVariant: { vester:super-express-trains-vol06:style4: "SkyA"      }, include: [ "/VDK Train Vol06 AE Asama Skyliner"           ] }
+  - { ifVariant: { vester:super-express-trains-vol06:style4: "SkyB"      }, include: [ "/VDK Train Vol06 AE Ke.sei Skyliner"          ] }
+  - { ifVariant: { vester:super-express-trains-vol06:style4: "SkyG"      }, include: [ "/VDK Train Vol06 AE Skyliner Green"           ] }
+  - { ifVariant: { vester:super-express-trains-vol06:style4: "SkyP"      }, include: [ "/VDK Train Vol06 AE Skyliner Purple"          ] }
+  - { ifVariant: { vester:super-express-trains-vol06:style4: "SkyR"      }, include: [ "/VDK Train Vol06 AE Skyliner Red"             ] }
+  - { ifVariant: { vester:super-express-trains-vol06:style4: "SkyT"      }, include: [ "/VDK Train Vol06 AE Tsubasa Skyliner"         ] }
+  - { ifVariant: { vester:super-express-trains-vol06:style4: "AceG"      }, include: [ "/VDK Train Vol06 22600 Green ACE"             ] }
+  - { ifVariant: { vester:super-express-trains-vol06:style4: "AceK"      }, include: [ "/VDK Train Vol06 22600 Kintetsu ACE"          ] }
+  - { ifVariant: { vester:super-express-trains-vol06:style4: "CR"        }, include: [ "/VDK Train Vol06 Cross Rail"                  ] }
+  - { ifVariant: { vester:super-express-trains-vol06:style4: "GT"        }, include: [ "/VDK Train Vol06 GauTrain"                    ] }
+  - { ifVariant: { vester:super-express-trains-vol06:style4: "HERG"      }, include: [ "/VDK Train Vol06 HER type G"                  ] }
+  - { ifVariant: { vester:super-express-trains-vol06:style4: "LEXG"      }, include: [ "/VDK Train Vol06 LEX type G"                  ] }
+  - { ifVariant: { vester:super-express-trains-vol06:style4: "LEXN"      }, include: [ "/VDK Train Vol06 E259 LEX"                    ] }
+  - { ifVariant: { vester:super-express-trains-vol06:style4: "HEX"       }, include: [ "/VDK Train Vol06 E259 HEX"                    ] }
+  - { ifVariant: { vester:super-express-trains-vol06:style4: "NEX"       }, include: [ "/VDK Train Vol06 E259 NEX"                    ] }
+  - { ifVariant: { vester:super-express-trains-vol06:style4: "Gekko"     }, include: [ "/VDK Train Vol06 JNR985 Gekko"                ] }
+  - { ifVariant: { vester:super-express-trains-vol06:style4: "Raicho"    }, include: [ "/VDK Train Vol06 JNR985 Raicho"               ] }
+  - { ifVariant: { vester:super-express-trains-vol06:style4: "Aizu"      }, include: [ "/VDK Train Vol06 JRE985 Aizu"                 ] }
+  - { ifVariant: { vester:super-express-trains-vol06:style4: "Asama"     }, include: [ "/VDK Train Vol06 JRE985 Asama"                ] }
+  - { ifVariant: { vester:super-express-trains-vol06:style4: "Ayano"     }, include: [ "/VDK Train Vol06 JRE985 Ayano"                ] }
+  - { ifVariant: { vester:super-express-trains-vol06:style4: "Azusa"     }, include: [ "/VDK Train Vol06 JRE985 Azusa"                ] }
+  - { ifVariant: { vester:super-express-trains-vol06:style4: "Kamoshika" }, include: [ "/VDK Train Vol06 JRE985 Kamoshika"            ] }
+  - { ifVariant: { vester:super-express-trains-vol06:style4: "Viva"      }, include: [ "/VDK Train Vol06 JRE985 Viva Aizu"            ] }
+  - { ifVariant: { vester:super-express-trains-vol06:style4: "Kuroshio"  }, include: [ "/VDK Train Vol06 JRW985 Kuroshio"             ] }
+  - { ifVariant: { vester:super-express-trains-vol06:style4: "Shirasagi" }, include: [ "/VDK Train Vol06 JRW985 Shirasagi"            ] }
+  - { ifVariant: { vester:super-express-trains-vol06:style4: "SKuroshio" }, include: [ "/VDK Train Vol06 JRW985 Super Kuroshio"       ] }
+  - { ifVariant: { vester:super-express-trains-vol06:style4: "Tamba"     }, include: [ "/VDK Train Vol06 JRW985 Tamba"                ] }
+  - { ifVariant: { vester:super-express-trains-vol06:style4: "Yakumo"    }, include: [ "/VDK Train Vol06 JRW985 Yakumo"               ] }
+  - { ifVariant: { vester:super-express-trains-vol06:style4: "Yuttari"   }, include: [ "/VDK Train Vol06 JRW985 Yuttari Yakumo"       ] }
+  - { ifVariant: { vester:super-express-trains-vol06:style4: "Hakucho"   }, include: [ "/VDK Train Vol06 HEAT 789-1000 Super Hakucho" ] }
+  - { ifVariant: { vester:super-express-trains-vol06:style4: "Furico"    }, include: [ "/VDK Train Vol06 Furico 281 Super Hokuto"     ] }
+  - { ifVariant: { vester:super-express-trains-vol06:style4: "Hokuto"    }, include: [ "/VDK Train Vol06 HEAT281 Super Hokuto"        ] }
+  - { ifVariant: { vester:super-express-trains-vol06:style4: "Kamui"     }, include: [ "/VDK Train Vol06 789 Super Kamui"             ] }
+  - { ifVariant: { vester:super-express-trains-vol06:style4: "Ozara"     }, include: [ "/VDK Train Vol06 Furico 283 Super Ozara"      ] }
+  - { ifVariant: { vester:super-express-trains-vol06:style4: "Soya"      }, include: [ "/VDK Train Vol06 Tilt 261 Super Soya"         ] }
+  - { ifVariant: { vester:super-express-trains-vol06:style4: "Tokachi"   }, include: [ "/VDK Train Vol06 Tilt 261 Super Tokachi"      ] }
+
+
+variantInfo:
+- variantId: vester:super-express-trains-vol06:style1
+  description: |-
+    Choose a passenger train style (1 of 4).
+
+    ![](https://www.sc4evermore.com/images/jdownloads/screenshots/super-express-trains-montage.jpeg)
+  values: &values
+  - { value: "none"      , description: "No train will be installed for this slot." }
+  - { value: "SkyA"      , description: 'AE Asama Skyliner' }
+  - { value: "SkyB"      , description: 'AE Keisei Skyliner Blue' }
+  - { value: "SkyG"      , description: 'AE Keisei Skyliner Green' }
+  - { value: "SkyP"      , description: 'AE Keisei Skyliner Purple' }
+  - { value: "SkyR"      , description: 'AE Keisei Skyliner Red' }
+  - { value: "SkyT"      , description: 'AE Tsubasa Skyliner' }
+  - { value: "AceG"      , description: 'Green ACE' }
+  - { value: "AceK"      , description: 'Kintetsu ACE' }
+  - { value: "CR"        , description: 'CrossRail' }
+  - { value: "GT"        , description: 'GauTrain' }
+  - { value: "HERG"      , description: 'Hanshin type G' }
+  - { value: "LEXG"      , description: 'LEX type G' }
+  - { value: "LEXN"      , description: 'LEX type N' }
+  - { value: "HEX"       , description: 'HEX E259' }
+  - { value: "NEX"       , description: 'NEX E259' }
+  - { value: "Gekko"     , description: 'JNR985 Gekko' }
+  - { value: "Raicho"    , description: 'JNR985 Raicho' }
+  - { value: "Aizu"      , description: 'JRE985 Aizu' }
+  - { value: "Asama"     , description: 'JRE985 Asama' }
+  - { value: "Ayano"     , description: 'JRE985 Ayano' }
+  - { value: "Azusa"     , description: 'JRE985 Azusa' }
+  - { value: "Kamoshika" , description: 'JRE985 Kamoshika' }
+  - { value: "Viva"      , description: 'JRE985 Viva Aizu' }
+  - { value: "Kuroshio"  , description: 'JRW985 Kuroshio' }
+  - { value: "Shirasagi" , description: 'JRW985 Shirasagi' }
+  - { value: "SKuroshio" , description: 'JRW985 Super Kuroshio' }
+  - { value: "Tamba"     , description: 'JRW985 Tamba' }
+  - { value: "Yakumo"    , description: 'JRW985 Yakumo' }
+  - { value: "Yuttari"   , description: 'JRW985 Yuttari Yakumo' }
+  - { value: "Hakucho"   , description: 'Super Hakucho HEAT 789-1000' }
+  - { value: "Furico"    , description: 'Super Hokuto Furico 281' }
+  - { value: "Hokuto"    , description: 'Super Hokuto HEAT281' }
+  - { value: "Kamui"     , description: 'Super Kamui 789' }
+  - { value: "Ozara"     , description: 'Super Ozara Furico 283' }
+  - { value: "Soya"      , description: 'Super Soya Tilt 261' }
+  - { value: "Tokachi"   , description: 'Super Tokachi Tilt 261' }
+- variantId: vester:super-express-trains-vol06:style2
+  description: |-
+    Choose a passenger train style (2 of 4).
+
+    ![](https://www.sc4evermore.com/images/jdownloads/screenshots/super-express-trains-montage.jpeg)
+  values: *values
+- variantId: vester:super-express-trains-vol06:style3
+  description: |-
+    Choose a passenger train style (3 of 4).
+
+    ![](https://www.sc4evermore.com/images/jdownloads/screenshots/super-express-trains-montage.jpeg)
+  values: *values
+- variantId: vester:super-express-trains-vol06:style4
+  description: |-
+    Choose a passenger train style (4 of 4).
+
+    ![](https://www.sc4evermore.com/images/jdownloads/screenshots/super-express-trains-montage.jpeg)
+  values: *values
