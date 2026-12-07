@@ -1,0 +1,41 @@
+group: memo
+name: better-trains-dll
+version: "0.6.0"
+subfolder: 150-mods
+dependencies:
+- config:sc4-edition-windows-digital
+assets:
+- assetId: memo-better-trains-dll
+  withChecksum:
+  - include: /memo.better-trains.dll
+    sha256: e8556c866453da2ad11eecb89c3b6ff7db6d10174ab08c5a649bff6c973f5a6c
+
+info:
+  summary: A DLL that enables installing more than one train skin, and more
+  conflicts: |-
+    Only compatible with game version 1.1.641, the Windows digital edition.
+  description: |
+    Features:
+    * Multiple different train styles can coexist without mixing randomly.
+    * The length of trains can be configured individually.
+    * Supports custom rear carriages, such as a reversed engine at the end of a train.
+    * Supports complex train consists with train cars appearing in a specific order.
+
+    **Note:** These features only have an effect with train automata mods that have been updated to be compatible with the DLL.
+
+  author: memo
+  website: https://community.simtropolis.com/files/file/37770-better-trains-dll/
+  images:
+  - https://www.simtropolis.com/objects/screens/monthly_2026_12/logo-square.png.ba343c80efb0440032ff89b0c55a9df1.png
+  - https://www.simtropolis.com/objects/screens/monthly_2026_12/2026-09-29_09_57_51.jpeg.6dcc739016c708bbadf5609471e7cabd.jpeg
+  - https://www.simtropolis.com/objects/screens/monthly_2026_12/2026-11-20_23_32_33.jpeg.1e49e4c61bb5cbf153d4452465d46b3c.jpeg
+  - https://www.simtropolis.com/objects/screens/monthly_2026_12/2026-11-20_23_35_37.jpeg.afe47d2102108dab97f3f04adaff717a.jpeg
+  - https://www.simtropolis.com/objects/screens/monthly_2026_12/2026-11-20_23_39_44.jpeg.a5f669aa2db31865c8bc1f5bc8fa0c00.jpeg
+  - https://www.simtropolis.com/objects/screens/monthly_2026_12/2026-11-20_23_47_52.jpeg.9c6d44e6ef944782febe58733d8c7164.jpeg
+
+---
+assetId: memo-better-trains-dll
+version: "0.6.0"
+lastModified: "2026-12-06T16:11:10Z"
+nonPersistentUrl: https://community.simtropolis.com/files/file/37770-better-trains-dll/?do=download
+url: https://github.com/memo33/better-trains-dll/releases/download/0.6.0/better-trains-0.6.0.zip
