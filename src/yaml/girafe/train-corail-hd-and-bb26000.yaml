@@ -32,8 +32,8 @@ variants:
 ---
 group: girafe
 name: train-corail-hd-and-bb26000
-version: "1.0.0"
-subfolder: 710-automata
+version: "1.0.0-1"
+subfolder: 780-automata
 info:
   summary: HD automata for the passenger train, with BB26000 engines and Corail wagons
   description: |-

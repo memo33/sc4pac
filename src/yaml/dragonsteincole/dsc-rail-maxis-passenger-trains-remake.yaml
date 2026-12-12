@@ -1,7 +1,7 @@
 group: "dragonsteincole"
 name: "rail-maxis-passenger-trains-remake"
-version: "1.0.1-1"
-subfolder: "710-automata"
+version: "1.0.1-2"
+subfolder: "780-automata"
 variants:
 - variant: { nightmode: standard }
   assets:

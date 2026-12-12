@@ -1,7 +1,7 @@
 group: "rivit"
 name: "thalys-high-speed-train-rail"
-version: "1.0"
-subfolder: "710-automata"
+version: "1.0-1"
+subfolder: "780-automata"
 info:
   summary: "Replaces the passenger rail automata with a Thalys model"
   description: |
@@ -19,8 +19,8 @@ assets:
 ---
 group: "rivit"
 name: "thalys-high-speed-train-hsr"
-version: "1.0"
-subfolder: "710-automata"
+version: "1.0-1"
+subfolder: "780-automata"
 info:
   summary: "Replaces the HSR automata with a Thalys model"
   description: |

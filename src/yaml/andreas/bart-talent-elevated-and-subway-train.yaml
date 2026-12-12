@@ -1,7 +1,7 @@
 group: andreas
 name: bart-talent-elevated-and-subway-train
-version: "1.0"
-subfolder: 710-automata
+version: "1.0-1"
+subfolder: 780-automata
 info:
   summary: BART Talent elevated and subway train
   description: |
