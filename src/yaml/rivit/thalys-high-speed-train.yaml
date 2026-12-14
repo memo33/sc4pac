@@ -1,6 +1,6 @@
 group: "rivit"
 name: "thalys-high-speed-train-rail"
-version: "1.0-1"
+version: "2"
 subfolder: "780-automata"
 info:
   summary: "Replaces the passenger rail automata with a Thalys model"
@@ -14,12 +14,13 @@ info:
 assets:
   - assetId: "rivit-thalys-high-speed-train"
     include:
-      - Thalys Train.dat
+      - /Thalys as Passenger Train.dat
+      - /Thalys Models.dat
 
 ---
 group: "rivit"
 name: "thalys-high-speed-train-hsr"
-version: "1.0-1"
+version: "2"
 subfolder: "780-automata"
 info:
   summary: "Replaces the HSR automata with a Thalys model"
@@ -33,10 +34,11 @@ info:
 assets:
   - assetId: "rivit-thalys-high-speed-train"
     include:
-      - Thalys HSR.dat
+      - /Thalys as HSR Train.dat
+      - /Thalys Models.dat
 
 ---
 url: "https://community.simtropolis.com/files/file/31974-thalys-high-speed-train/?do=download"
 assetId: "rivit-thalys-high-speed-train"
-version: "1.0"
-lastModified: "2017-10-14T22:34:50Z"
+version: "2"
+lastModified: "2026-12-13T11:07:39Z"
