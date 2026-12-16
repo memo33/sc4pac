@@ -27,6 +27,8 @@ info:
     - https://www.simtropolis.com/objects/screens/monthly_2018_02/closeup.thumb.jpg.a77e5252f67dd1dd2eadcf9adbe0dc30.jpg
     - https://www.simtropolis.com/objects/screens/monthly_2018_02/logo.thumb.jpg.c5926809b29dd839553292b9dd8c7625.jpg
 
+dependencies:
+  - andisart:tower-verre-model
 variants:
 - variant: { nightmode: standard }
   assets:
