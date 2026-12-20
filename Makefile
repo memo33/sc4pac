@@ -73,4 +73,10 @@ test-install: list-modified-packages
 	cd $(TEST_INSTALL_PROFILE_DIR) && \
 		$(SC4PAC) test $(MODIFIED_PKGS)
 
+attestation-check: list-modified-packages
+	@read -e -p "==> Download and check attestations for these packages? [y/n]" choice && \
+		[[ "$$choice" == [Yy]* ]] || { echo "Aborting." ; false; }
+	git diff "$(shell git merge-base @ "origin/main")" --diff-filter=d --name-only -- "src/yaml" \
+		| xargs --delimiter '\n' python $(ACTIONS)/src/check-attestations.py
+
 .PHONY: gh-pages gh-pages-no-lint channel host host-docs lint sc4e-check-updates st-check-updates st-url-check list-modified-packages test-install

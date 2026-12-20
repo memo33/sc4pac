@@ -101,6 +101,26 @@ This is required for http files in the default channel, but can be omitted in lo
 
 The file hash can be acquired via PowerShell with `Get-FileHash asset.zip | Format-List` or via Bash with `sha256sum asset.zip`.
 
+### `attestation`
+
+For DLLs and other executables, it is recommended to publish them with an artifact attestation that records how they were built.
+See [Proving where a DLL came from and how it was built](https://community.simtropolis.com/forums/topic/764565-proving-where-a-dll-came-from-and-how-it-was-built/)
+and [sc4-dll-actions](https://github.com/memo33/sc4-dll-actions).
+Including the attestation metadata in the yaml file, allows verifying this attestation claim.
+```yaml
+attestation:
+  attestationHttpUrl: https://github.com/NAMTeam/nam-dll/attestations/73434035
+  sourceDigest: 2beb317a5ddc025f2e659c80d856b28b31aa34a9
+  signerWorkflow: memo33/sc4-dll-actions/.github/workflows/attested-build.yaml
+  signerDigest: c7aa3d2d748a9bd52a573a79f1f6ba78dde6f25f
+checksum:
+  sha256: 145fee8634ee11511ac6ea61bf082ef37e0b6bb56929e1a6501e7da49bdd66e7
+```
+
+The `checksum` field is mandatory in this case.
+The `attestationHttpUrl` can be found at `https://github.com/DLLOWNER/DLLREPO/attestations` of a GitHub repository.
+The `sourceDigest`, `signerWorkflow` and `signerDigest` can be obtained from there.
+
 ### `nonPersistentUrl`
 
 When the `url` points to a specific _persistent_ version of a file,

@@ -30,3 +30,10 @@ version: "2.1.2"
 lastModified: "2026-11-28T13:34:36Z"
 nonPersistentUrl: "https://community.simtropolis.com/files/file/36142-submenus-dll/?do=download"
 url: "https://github.com/memo33/submenus-dll/releases/download/2.1.2/submenus-dll-2.1.2.zip"
+checksum:
+  sha256: 3e5610836fe3bea13d5baa64f21fd7f44f1c4db2ca8beb7481ca34cb6748bbb7
+attestation:
+  sourceDigest: 79563030ef55905b85057d9d6ea304c19abb149a
+  signerWorkflow: memo33/sc4-dll-actions/.github/workflows/attested-build.yaml
+  signerDigest: 089439ad8b5147ebb83759db3bd66cda46ae070a
+  attestationHttpUrl: https://github.com/memo33/submenus-dll/attestations/73447280
