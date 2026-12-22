@@ -1,12 +1,12 @@
 assetId: vester-train-mods-vol04-glr-tram
-version: "4"
-lastModified: "2026-12-06T05:51:38-08:00"
+version: "4.1"
+lastModified: "2026-12-22T10:45:21Z"
 url: https://www.sc4evermore.com/index.php/downloads/send/41-automata-mods/302-bsc-vdk-train-mods-vol-04-glr-tram-mod-vol04
 
 ---
 group: vester
 name: glr-tram-mod-vol04
-version: "4"
+version: "4.1"
 subfolder: 780-automata
 
 info:
