@@ -1,6 +1,6 @@
 group: memo
 name: better-trains-dll
-version: "0.6.0"
+version: "0.6.1"
 subfolder: 150-mods
 dependencies:
 - config:sc4-edition-windows-digital
@@ -8,7 +8,7 @@ assets:
 - assetId: memo-better-trains-dll
   withChecksum:
   - include: /memo.better-trains.dll
-    sha256: e8556c866453da2ad11eecb89c3b6ff7db6d10174ab08c5a649bff6c973f5a6c
+    sha256: 0f3272a65e4b01cfa794065d452b2829008000dc30c22c7192e561acb3417abb
 
 info:
   summary: A DLL that enables installing more than one train skin, and more
@@ -35,7 +35,14 @@ info:
 
 ---
 assetId: memo-better-trains-dll
-version: "0.6.0"
-lastModified: "2026-12-06T16:11:10Z"
+version: "0.6.1"
+lastModified: "2026-12-22T10:55:46Z"
 nonPersistentUrl: https://community.simtropolis.com/files/file/37770-better-trains-dll/?do=download
-url: https://github.com/memo33/better-trains-dll/releases/download/0.6.0/better-trains-0.6.0.zip
+url: https://github.com/memo33/better-trains-dll/releases/download/0.6.1/better-trains-0.6.1.zip
+checksum:
+  sha256: dbc194d9a32aca7348a7f1d8b9fb6b94d33dfbd87f7ab73399a9476a23db42e0
+attestation:
+  attestationHttpUrl: https://github.com/memo33/better-trains-dll/attestations/85100287
+  sourceDigest: bf7ded5e6d97304ce6de48e8833fd74616598eb4
+  signerWorkflow: memo33/sc4-dll-actions/.github/workflows/attested-build.yaml
+  signerDigest: a2b19afc2acfaf78bc23191c019955022725e514
