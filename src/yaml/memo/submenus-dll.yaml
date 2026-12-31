@@ -1,6 +1,6 @@
 group: "memo"
 name: "submenus-dll"
-version: "2.1.2"
+version: "2.1.3"
 subfolder: "150-mods"
 dependencies:
 - "null-45:sc4-resource-loading-hooks"
@@ -9,7 +9,7 @@ assets:
 - assetId: "memo-submenus-dll"
   withChecksum:
   - include: "/memo.submenus.dll"
-    sha256: 5435fa5b7ae717f70f9cf77a77b19eab7a4ae96d8485af695984a09409cbe7e5
+    sha256: 95bd3e74455f52c1da5c9f07f0b32c881ee14a937ab26ec0a5e00c3b0d1d9227
 
 info:
   summary: "Adds more submenus to the game"
@@ -26,14 +26,14 @@ info:
 
 ---
 assetId: "memo-submenus-dll"
-version: "2.1.2"
-lastModified: "2026-11-28T13:34:36Z"
+version: "2.1.3"
+lastModified: "2026-12-31T13:11:55Z"
 nonPersistentUrl: "https://community.simtropolis.com/files/file/36142-submenus-dll/?do=download"
-url: "https://github.com/memo33/submenus-dll/releases/download/2.1.2/submenus-dll-2.1.2.zip"
+url: "https://github.com/memo33/submenus-dll/releases/download/2.1.3/submenus-dll-2.1.3.zip"
 checksum:
-  sha256: 3e5610836fe3bea13d5baa64f21fd7f44f1c4db2ca8beb7481ca34cb6748bbb7
+  sha256: 56ee89056c1ac9e9f3455ffef08bf90c43830d7420e87a0af32899d83f172d21
 attestation:
-  sourceDigest: 79563030ef55905b85057d9d6ea304c19abb149a
+  sourceDigest: 1e55d9b14424b603476b4e326f20e2a544d7ab64
   signerWorkflow: memo33/sc4-dll-actions/.github/workflows/attested-build.yaml
-  signerDigest: 089439ad8b5147ebb83759db3bd66cda46ae070a
-  attestationHttpUrl: https://github.com/memo33/submenus-dll/attestations/73447280
+  signerDigest: a2b19afc2acfaf78bc23191c019955022725e514
+  attestationHttpUrl: https://github.com/memo33/submenus-dll/attestations/89390920
